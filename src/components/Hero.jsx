@@ -7,7 +7,6 @@ import {
   Button,
   Card,
 } from "@mui/material";
-import ArrowForwardIcon from "@mui/icons-material/ArrowForward";
 import { alpha } from "@mui/material/styles";
 import { STATS } from "../data";
 import image from "../assets/profile.jpeg";
@@ -105,7 +104,7 @@ export default function Hero() {
                 variant="contained"
                 color="primary"
                 size="large"
-                endIcon={<ArrowForwardIcon />}
+                endIcon="→"
                 onClick={() => scrollTo("contact")}
                 sx={{ px: 4, py: 1.5 }}
               >

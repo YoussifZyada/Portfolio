@@ -10,24 +10,18 @@ import {
   IconButton,
 } from "@mui/material";
 import { alpha } from "@mui/material/styles";
-import EmailIcon from "@mui/icons-material/Email";
-import PhoneIcon from "@mui/icons-material/Phone";
-import LocationOnIcon from "@mui/icons-material/LocationOn";
-import LinkedInIcon from "@mui/icons-material/LinkedIn";
-import GitHubIcon from "@mui/icons-material/GitHub";
-import SendIcon from "@mui/icons-material/Send";
 import SectionTitle from "./SectionTitle";
 import { CONTACT_INFO } from "../data";
 
 const CONTACT_ICONS = {
-  Email: <EmailIcon />,
-  Phone: <PhoneIcon />,
-  Location: <LocationOnIcon />,
+  Email: "📧",
+  Phone: "📱",
+  Location: "📍",
 };
 
 const SOCIAL = [
-  { icon: <LinkedInIcon />, color: "#0A66C2", href: "https://www.linkedin.com/in/youssifzyada" },
-  { icon: <GitHubIcon />, color: "#1A1A2E", href: "https://github.com/YoussifZyada" },
+  { icon: "💼", color: "#0A66C2", href: "https://www.linkedin.com/in/youssifzyada" },
+  { icon: "🐙", color: "#1A1A2E", href: "https://github.com/YoussifZyada" },
 ];
 
 const inputSx = {
@@ -178,7 +172,7 @@ export default function Contact() {
                     variant="contained"
                     color="primary"
                     size="large"
-                    endIcon={sent ? "✓" : <SendIcon />}
+                    endIcon={sent ? "✓" : "📤"}
                     onClick={handleSubmit}
                     sx={{
                       py: 1.8,

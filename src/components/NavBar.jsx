@@ -8,8 +8,6 @@ import {
   IconButton,
   Fade,
 } from "@mui/material";
-import MenuIcon from "@mui/icons-material/Menu";
-import CloseIcon from "@mui/icons-material/Close";
 import { NAV_LINKS } from "../data";
 
 const scrollTo = (id) => {
@@ -88,7 +86,7 @@ export default function NavBar() {
             sx={{ display: { md: "none" }, color: "#1A1A2E" }}
             onClick={() => setOpen(!open)}
           >
-            {open ? <CloseIcon /> : <MenuIcon />}
+            {open ? "✕" : "☰"}
           </IconButton>
         </Toolbar>
       </AppBar>
@@ -112,7 +110,7 @@ export default function NavBar() {
             sx={{ position: "absolute", top: 16, right: 16, color: "#1A1A2E" }}
             onClick={() => setOpen(false)}
           >
-            <CloseIcon />
+            ✕
           </IconButton>
           {NAV_LINKS.map((l) => (
             <Typography

@@ -1,12 +1,10 @@
 import { Box, Container, Card, Typography } from "@mui/material";
-import CodeIcon from "@mui/icons-material/Code";
-import AccountBalanceIcon from "@mui/icons-material/AccountBalance";
 import SectionTitle from "./SectionTitle";
 import { EDUCATION } from "../data";
 
 const ICONS = {
-  code: <CodeIcon />,
-  accounting: <AccountBalanceIcon />,
+  code: "💻",
+  accounting: "📊",
 };
 
 const COLORS = ["#E8521A", "#3498DB"];

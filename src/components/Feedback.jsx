@@ -9,7 +9,6 @@ import {
   Divider,
 } from "@mui/material";
 import { alpha } from "@mui/material/styles";
-import FormatQuoteIcon from "@mui/icons-material/FormatQuote";
 import SectionTitle from "./SectionTitle";
 import { FEEDBACKS } from "../data";
 
@@ -47,7 +46,7 @@ export default function Feedback() {
                   flexDirection: "column",
                 }}
               >
-                <FormatQuoteIcon
+                <Typography
                   sx={{
                     color: alpha("#E8521A", 0.15),
                     fontSize: 64,
@@ -55,7 +54,9 @@ export default function Feedback() {
                     top: 12,
                     right: 16,
                   }}
-                />
+                >
+                  "
+                </Typography>
 
                 <Rating
                   value={f.rating}
